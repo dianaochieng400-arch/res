@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "OmniAI — One workspace. Every intelligence.",
+  "short_name": "OmniAI",
+  "description": "A unified workspace for leading AI models.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#09090f",
+  "theme_color": "#09090f",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "/icons/omniai-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/omniai-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/omniai-192.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
